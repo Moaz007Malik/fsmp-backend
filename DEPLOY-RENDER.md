@@ -24,7 +24,7 @@ Database name: `catering` (seed with `npm run seed` locally if empty).
 
 | Field | Value |
 |--------|--------|
-| **Root Directory** | `backend` |
+| **Root Directory** | *(leave blank — this repo is the backend)* |
 | **Runtime** | Node |
 | **Build Command** | `npm install` |
 | **Start Command** | `npm start` |
@@ -97,3 +97,4 @@ Remove or pause the `catering-backend` Vercel project so traffic only hits Rende
 | CORS / network error in browser | Set `FRONTEND_URL` on Render to exact frontend origin; redeploy |
 | 404 on `/api/...` | `VITE_API_URL` must end with `/api` |
 | Cold start slow on free tier | First request after idle may take ~30s on Render free plan |
+| `Publish directory npm start does not exist` | You created a **Static Site** by mistake. Delete it and create a **Web Service** instead. `npm start` goes in **Start Command**, not Publish Directory |
